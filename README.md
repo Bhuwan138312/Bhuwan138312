@@ -9,35 +9,18 @@
 ## 🧠 About Me  
 
 I’m a backend-focused developer with **Java as my core language** and **Python as a strong secondary skill**.  
-I enjoy building real-world systems like **inventory, billing, dashboards, and automation tools**.
-
-I like understanding how things work internally — not just making them run.
+I build **real-world systems** like inventory, billing, dashboards, and automation tools.
 
 ---
 
 ## 🛠️ Tech Stack  
 
-### 🧑‍💻 Languages  
-- **Java (Core, OOP, Collections, Multithreading)**  
-- **Python (Automation, Backend, Scripting)**  
-- SQL  
-- JavaScript (basic)
-
-### 🔧 Backend  
-- Spring Boot  
-- REST APIs  
-- Flask (Python)  
-- Maven  
-
-### 🗄 Databases  
-- MySQL  
-- SQLite  
-
-### 🛠 Tools  
-- Git & GitHub  
-- IntelliJ IDEA  
-- VS Code  
-- Postman  
+| 🧑‍💻 Languages | 🔧 Backend | 🗄 Databases | 🛠 Tools |
+|---------------|-----------|-------------|---------|
+| Java | Spring Boot | MySQL | Git & GitHub |
+| Python | REST APIs | SQLite | IntelliJ IDEA |
+| SQL | Flask |  | VS Code |
+| JavaScript (Basic) | Maven |  | Postman |
 
 ---
 
@@ -46,7 +29,7 @@ I like understanding how things work internally — not just making them run.
 - Inventory & Billing Management System  
 - Backend APIs using Spring Boot  
 - Python automation tools  
-- Improving system design & clean architecture  
+- System design & clean architecture  
 
 ---
 
