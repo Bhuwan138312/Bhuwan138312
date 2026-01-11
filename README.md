@@ -42,18 +42,4 @@ I build **real-world systems** like inventory, billing, dashboards, and automati
 
 ---
 
-## 📊 GitHub Stats  
-
-![Bhuwan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Bhuwan138312&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Bhuwan138312&layout=compact&theme=tokyonight)
-
----
-
-## 🌐 Connect With Me  
-
-- GitHub: https://github.com/Bhuwan138312  
-
----
-
 ⚡ *Java for power. Python for speed. Backend for life.*
